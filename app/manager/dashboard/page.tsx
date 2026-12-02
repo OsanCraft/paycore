@@ -1,6 +1,7 @@
 /**
  * Manager dashboard shell (force-dynamic) composing stat and grid cards.
  */
+import Link from "next/link"
 import ManagerStatCards from "@/components/manager/stat-cards/Statcards"
 import GridContent from "@/components/manager/grid-content/GridContent"
 import { getActiveEmployeesCount, getTotalAnnualPayroll } from "@/lib/supabase/employee"
@@ -32,6 +33,7 @@ export default async function ManagerDashboardPage() {
                 totalAnnualPayroll={totalAnnualPayroll}
             />
 
+            <Link className="my-4 inline-block underline" href="/manager/payroll-assistant">Open payroll assistant</Link>
             <GridContent />
 
         </div>
