@@ -8,13 +8,21 @@ A full-stack payroll management web application built with Next.js, React 19, Su
 
 | Layer | Technology |
 | --- | --- |
-| Framework | Next.js 16 (App Router) with Turbopack |
+| Framework | Next.js 16 (App Router), React 19, and Turbopack |
 | Language | TypeScript |
 | Database / Auth | Supabase (PostgreSQL + RLS) |
+| Data fetching and tables | TanStack Query and TanStack Table |
+| Paystub PDFs | React PDF Renderer |
 | Styling | TailwindCSS v4 + shadcn/ui |
 | Testing | Vitest + React Testing Library |
 
 ---
+
+## Planned AI payroll assistant
+
+Managers will be able to start a payroll run in chat by entering employee names, hours, and pay-period details. For example, a manager could type “Prepare payroll for Jordan Lee and Sam Patel for November 1–15 using their approved hours.” The assistant will organize the entries by employee and pay period, match them to payroll records, and ask for clarification when a name matches multiple people or required data is missing.
+
+The assistant will recommend the next action for each exception and explain its reasoning. For example, if submitted hours differ from an approved timesheet, it will show both values and suggest reviewing the discrepancy before including that employee. PayCore’s payroll logic will calculate the amounts for the manager to review. Once the manager approves the run, a planned payout integration will submit payments and track the result for each employee.
 
 ## Getting Started
 
